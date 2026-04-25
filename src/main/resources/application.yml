@@ -1,0 +1,11 @@
+spring:
+  profiles:
+    active: ${ENVIRONMENT:local}
+
+resource-server:
+  url: ${RESOURCE_SERVER_URL:http://localhost:8081}
+
+clouddb:
+  sql:
+    timeout-seconds: 30
+    max-rows: 1000

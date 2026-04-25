@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(BASE=/Users/kdw08/Desktop/madp/clouddb/src/main/java/madp/clouddb/global)",
+      "Bash(mkdir -p $BASE/annotation)",
+      "Bash(mkdir -p $BASE/aspect)",
+      "Bash(mkdir -p $BASE/configuration)",
+      "Bash(mkdir -p $BASE/entity)",
+      "Bash(find /Users/kdw08/Desktop/madp/madp-appdeployment -name *.env -o -name .env* -o -name .gitignore)"
+    ]
+  }
+}
